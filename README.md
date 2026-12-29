@@ -52,3 +52,31 @@ Technologies Used
 - Compiler: GCC
 - Data Structure: Single Linked List
 - Storage: Text File
+- 
+Format Specifiers used :
+
+%d – Integer
+
+%s – String
+
+%49s – Maximum 49 characters
+
+%c – Character
+
+%f – Float
+
+%lf – Double in scanf()
+
+%llu – Unsigned long long
+
+%.2f – Two decimal places
+
+%% – Percentage symbol
+
+%[^\n] – Read a line including spaces.
+
+Escape Sequences Used :
+\n	Move to the next line
+\t	Give a tab space
+\\	Print a backslash
+"\"""	Print double quotation marks
