@@ -66,11 +66,11 @@ void sort(ST *ptr)
         return;
     }
 
-    printf("\nRoll\tName\tPercentage\n");
+    printf("\t\tRoll\tName\tPercentage\n");
 
     for(i = 0; i < n; i++)
     {
-        printf("%d\t%s\t%.2f\n",
+        printf("\t\t%d\t%s\t%.2f\n",
                arr[i]->roll,
                arr[i]->name,
                arr[i]->percentage);
